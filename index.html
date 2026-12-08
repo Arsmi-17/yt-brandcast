@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10080b">
+  <title>Brandcast · Your video</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/config.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="brand"><span class="brand-mark" aria-hidden="true">▶</span><span>BRANDCAST</span></header>
+    <div class="layout">
+      <section class="details" aria-labelledby="clip-title">
+        <p class="eyebrow">YOUR MOMENT, READY TO REPLAY</p>
+        <h1 id="clip-title">Your video</h1>
+        <p class="intro">Watch your Brandcast clip and save it to your device.</p>
+        <p class="status" id="clip-status" role="status">Loading your video…</p>
+        <a class="download" id="download-video" hidden>Download video <span aria-hidden="true">↓</span></a>
+        <p class="help">Keep this page open or save its link to watch again.</p>
+      </section>
+      <section class="player-card" aria-label="Video">
+        <iframe id="clip-player" title="Brandcast video player" allow="fullscreen" allowfullscreen referrerpolicy="no-referrer" hidden></iframe>
+        <div class="player-loading" id="player-loading" aria-hidden="true"><span class="spinner"></span></div>
+        <div class="player-error" id="player-error" hidden><span aria-hidden="true">▶</span><p>Video unavailable</p></div>
+      </section>
+    </div>
+    <footer>BRANDCAST</footer>
+  </main>
+</body>
+</html>
